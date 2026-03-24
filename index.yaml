@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  e13ownchart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-03-24T12:34:36.9712396+05:30"
+    description: creating the own chart called as e13ownchart
+    digest: b1837febb7d48f56e49517c64b44ba30243118cf70ca5fa85448362afc222fc5
+    name: e13ownchart
+    type: application
+    urls:
+    - e13ownchart-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-24T12:34:36.9578405+05:30"
